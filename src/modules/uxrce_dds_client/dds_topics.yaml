@@ -81,6 +81,23 @@ publications:
     type: px4_msgs::msg::SensorGps
     rate_limit: 50.
 
+  - topic: /fmu/out/sensor_gps
+    type: px4_msgs::msg::SensorGps
+    rate_limit: 50.
+
+  - topic: /fmu/out/sensor_gps
+    type: px4_msgs::msg::SensorGps
+    rate_limit: 50.
+    instance: 1
+
+  - topic: /fmu/out/vehicle_imu
+    type: px4_msgs::msg::VehicleImu
+    rate_limit: 50.
+
+  - topic: /fmu/out/vehicle_air_data
+    type: px4_msgs::msg::VehicleAirData
+    rate_limit: 50.
+
   - topic: /fmu/out/vehicle_local_position
     type: px4_msgs::msg::VehicleLocalPosition
     rate_limit: 50.
