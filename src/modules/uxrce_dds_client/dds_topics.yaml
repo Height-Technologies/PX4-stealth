@@ -94,6 +94,10 @@ publications:
     type: px4_msgs::msg::VehicleImu
     rate_limit: 50.
 
+  - topic: /fmu/out/vehicle_magnetometer
+    type: px4_msgs::msg::VehicleMagnetometer
+    rate_limit: 50.
+
   - topic: /fmu/out/vehicle_air_data
     type: px4_msgs::msg::VehicleAirData
     rate_limit: 50.
